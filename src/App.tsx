@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react"
-import { Bar, BarChart, CartesianGrid, Cell, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts"
+import { Bar, BarChart, CartesianGrid, Cell, Legend, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts"
 import { parseCsv } from "./csv"
 
 type Complaint = {
@@ -98,6 +98,7 @@ export default function App() {
                 <XAxis dataKey="theme" tick={{ fontSize: 12 }} />
                 <YAxis allowDecimals={false} />
                 <Tooltip />
+                <Legend />
                 <Bar dataKey="silent" stackId="a" fill="#0f5f5a" name="Did not buy again" />
                 <Bar dataKey="returned" stackId="a" fill="#b7ccc8" name="Bought again" radius={[6, 6, 0, 0]} />
               </BarChart>
@@ -115,6 +116,7 @@ export default function App() {
                   ))}
                 </Pie>
                 <Tooltip />
+                <Legend />
               </PieChart>
             </ResponsiveContainer>
           </div>
