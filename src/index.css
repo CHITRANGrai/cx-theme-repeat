@@ -31,4 +31,8 @@ th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #e7efed; 
 .quiet { color: #5c6f6b; }
 .legend { display: flex; gap: 14px; font-size: 13px; color: #3d4f4c; }
 .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 99px; margin-right: 6px; }
-@media (max-width: 900px) { .kpis, .fixes { grid-template-columns: 1fr; } h1 { font-size: 32px; } }
+.excel { display: inline-flex; flex-direction: column; gap: 2px; background: #0f5f5a; color: white; text-decoration: none; border-radius: 14px; padding: 14px 18px; }
+.excel span { font-size: 13px; opacity: 0.85; }
+.charts { display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 14px; margin: 14px 0; }
+.chart { height: 280px; }
+@media (max-width: 900px) { .kpis, .fixes, .charts { grid-template-columns: 1fr; } h1 { font-size: 32px; } }
